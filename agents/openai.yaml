@@ -1,0 +1,6 @@
+interface:
+  display_name: "小于_快速看业务"
+  short_description: "用大白话讲清龙头价值、用户用法和赚钱方式"
+  default_prompt: "Use $xiaoyu-quick-business 用大白话研究这个业务，说明龙头在宣传什么、客户最愿意为什么掏钱、每一步谁怎么用，最后用一个简单例子总结。"
+policy:
+  allow_implicit_invocation: false
